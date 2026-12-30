@@ -1,0 +1,27 @@
+{
+  "file": "/workspace/billionsz-batch-8/sites/usa-tivanocuttingboard/index.html",
+  "title": "Tivano Cutting Board® | USA Website",
+  "wordCount": 1695,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "missingFullStopCount": 0,
+  "missingFullStop": [],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 5.64,
+  "maxOverlapSibling": "tivano",
+  "identicalSents": 18,
+  "identicalSamples": [
+    "tivano: what is the tivano cutting board",
+    "tivano: what happens after i click the tivano cutting board buy now button",
+    "tivano: tivano cutting board is a trademark of its owner"
+  ]
+}
